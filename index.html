@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17382d">
+  <title>Campfinder California</title>
+  <style>
+:root{--forest:#17382d;--forest2:#235343;--cream:#f5f0e6;--paper:#fffdf8;--orange:#e96f3c;--ink:#18322a;--muted:#66756f;--line:#d9ded7;--shadow:0 18px 50px rgba(25,54,44,.12)}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.topbar{height:76px;padding:0 max(24px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(23,56,45,.12);background:rgba(245,240,230,.92);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}.brand{color:var(--forest);font-family:Georgia,serif;font-size:22px;font-weight:700;text-decoration:none}.brand span{color:var(--orange);font-style:italic}.source-chip{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#e7ece5;padding:9px 13px;border-radius:99px}.source-chip span{display:inline-block;width:8px;height:8px;background:#3c8b61;border-radius:50%;margin-right:7px}main{max-width:1120px;margin:auto;padding:72px 24px 90px}.hero{text-align:center;max-width:760px;margin:auto}.eyebrow{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:.16em}.hero h1{font:700 clamp(48px,7vw,78px)/.96 Georgia,serif;letter-spacing:-.045em;margin:18px 0 20px}.hero p{color:var(--muted);font-size:19px;line-height:1.6;max-width:620px;margin:auto}.search-card{max-width:920px;margin:54px auto 0;background:var(--paper);border:1px solid rgba(23,56,45,.1);border-radius:24px;padding:34px;box-shadow:var(--shadow)}.card-heading,.needs>div:first-child,.results-heading{display:flex;align-items:center;justify-content:space-between}.card-heading>div,.needs>div:first-child{display:flex;align-items:center;gap:14px}.card-heading h2,.needs h2{margin:0;font:700 25px Georgia,serif}.card-heading p,.needs p{margin:4px 0 0;color:var(--muted);font-size:13px}.step{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:white;font:700 15px Georgia,serif}.text-button{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer}.field{display:block}.field>span{display:block;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:9px}form{margin-top:28px}.input-wrap{position:relative}.input-wrap b{position:absolute;left:16px;top:13px;color:var(--orange);font-size:22px}.input-wrap input{padding-left:47px}input,select{width:100%;height:52px;border:1px solid #cfd7d1;border-radius:10px;background:#fff;color:var(--ink);font:inherit;padding:0 15px;outline:none}input:focus,select:focus{border-color:var(--forest2);box-shadow:0 0 0 3px rgba(35,83,67,.12)}.date-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.drive-field{margin-top:20px}.needs{border-top:1px solid var(--line);margin-top:30px;padding-top:30px}.need-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.need{min-height:76px;border:1px solid var(--line);border-radius:13px;padding:13px 15px;display:flex;align-items:center;gap:12px;background:white}.need.active{border-color:#91aa9d;background:#f4f8f4}.need-icon{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:#e9eee8;color:var(--forest);font-size:24px}.need b,.need small{display:block}.need b{font-size:14px}.need small{color:var(--muted);margin-top:4px;font-size:12px}.check{margin-left:auto;width:22px;height:22px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font-size:12px}.toggle-row{cursor:pointer}.toggle-row input{display:none}.toggle-row i{width:44px;height:25px;border-radius:99px;background:#bbc6c0;margin-left:auto;position:relative;transition:.2s}.toggle-row i:after{content:"";position:absolute;width:19px;height:19px;background:white;border-radius:50%;top:3px;left:3px;box-shadow:0 1px 4px #667;transition:.2s}.toggle-row input:checked+i{background:var(--forest)}.toggle-row input:checked+i:after{left:22px}.search-button{width:100%;height:58px;margin-top:28px;border:0;border-radius:12px;padding:0 20px;background:var(--orange);color:white;font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;box-shadow:0 8px 18px rgba(233,111,60,.24)}.search-button:hover{background:#d95f31;transform:translateY(-1px)}.search-button b{font-size:22px}.results{max-width:920px;margin:70px auto 0}.results-heading h2{font:700 35px Georgia,serif;margin:8px 0 0}.demo-badge{background:#e8eee9;color:var(--forest);padding:8px 12px;border-radius:99px;font-size:12px;font-weight:700}.notice{display:flex;gap:12px;background:#fff4d9;border:1px solid #ead7a7;border-radius:12px;padding:15px;margin:22px 0}.notice b{white-space:nowrap}.notice span{font-size:13px;color:#6d654e;line-height:1.45}.results-list{display:grid;gap:16px}.result-card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:22px;display:grid;grid-template-columns:1fr auto;gap:18px;box-shadow:0 6px 22px rgba(25,54,44,.06)}.result-card h3{font:700 23px Georgia,serif;margin:0 0 7px}.result-meta{color:var(--muted);font-size:13px;margin-bottom:14px}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{background:#edf1eb;border-radius:99px;padding:7px 10px;font-size:11px;font-weight:700}.tag.shade{background:#e2efe5;color:#275f3f}.result-actions{display:flex;flex-direction:column;justify-content:center;align-items:end;gap:8px}.match-score{font-size:12px;color:var(--muted)}.match-score b{color:#2e724d}.reserve-link{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:white;text-decoration:none;border-radius:9px;padding:12px 15px;font-size:13px;font-weight:800}.empty{text-align:center;background:white;border:1px solid var(--line);padding:40px;border-radius:16px}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,30px);opacity:0;background:var(--forest);color:white;padding:12px 18px;border-radius:8px;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}footer{text-align:center;color:var(--muted);padding:30px;font-size:12px;border-top:1px solid rgba(23,56,45,.1)}footer span{margin-left:8px}@media(max-width:700px){main{padding:45px 16px 70px}.topbar{padding:0 16px}.source-chip{display:none}.hero h1{font-size:48px}.search-card{padding:22px}.date-grid,.need-options{grid-template-columns:1fr}.card-heading p,.needs p{display:none}.results-heading{align-items:end}.result-card{grid-template-columns:1fr}.result-actions{align-items:stretch}.reserve-link{justify-content:center}.notice{display:block}.notice b{display:block;margin-bottom:5px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Campfinder <span>California</span></a>
+    <div class="source-chip"><span></span> ReserveCalifornia</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">LESS SEARCHING · MORE CAMPING</div>
+      <h1>Your next shady<br>tent site is out there.</h1>
+      <p>Tell us where and when. We’ll narrow the hunt to California campgrounds that fit.</p>
+    </section>
+
+    <section class="search-card" aria-labelledby="search-title">
+      <div class="card-heading">
+        <div><span class="step">1</span><div><h2 id="search-title">Plan your stay</h2><p>Start broad—we’ll sort the best fits first.</p></div></div>
+        <button id="clearBtn" class="text-button" type="button">Clear</button>
+      </div>
+      <form id="searchForm">
+        <label class="field location-field">
+          <span>Where do you want to camp?</span>
+          <div class="input-wrap"><b>⌖</b><select id="location" required aria-label="Camping location" style="padding-left:47px">
+            <option value="santa cruz" selected>Santa Cruz</option>
+            <option value="bay area">San Francisco Bay Area</option>
+            <option value="monterey">Monterey</option>
+            <option value="big sur">Big Sur</option>
+            <option value="central coast">Central Coast</option>
+            <option value="sierra">Sierra Nevada</option>
+            <option value="sacramento">Sacramento area</option>
+            <option value="los angeles">Los Angeles area</option>
+            <option value="orange county">Orange County</option>
+            <option value="san diego">San Diego area</option>
+          </select></div>
+        </label>
+        <div class="date-grid">
+          <label class="field"><span>Arrive</span><input id="arrival" type="date" required></label>
+          <label class="field"><span>Depart</span><input id="departure" type="date" required></label>
+        </div>
+        <label class="field drive-field">
+          <span>Maximum drive from location</span>
+          <select id="radius"><option value="50">50 miles</option><option value="100" selected>100 miles</option><option value="200">200 miles</option><option value="999">Anywhere in California</option></select>
+        </label>
+        <div class="needs">
+          <div><span class="step">2</span><div><h2>Your must-haves</h2><p>We’ll hide anything that doesn’t fit.</p></div></div>
+          <div class="need-options">
+            <div class="need active"><span class="need-icon">△</span><span><b>Tent camping</b><small>Always included</small></span><span class="check">✓</span></div>
+            <label class="need toggle-row" for="shade"><span class="need-icon">♧</span><span><b>Shade</b><small>Wooded or shaded sites</small></span><input id="shade" type="checkbox" checked><i></i></label>
+          </div>
+        </div>
+        <button class="search-button" type="submit"><span>Find matching campsites</span><b>→</b></button>
+      </form>
+    </section>
+
+    <section id="resultsSection" class="results" hidden>
+      <div class="results-heading"><div><div class="eyebrow">YOUR SHORTLIST</div><h2 id="resultCount">Matching campgrounds</h2></div><span class="demo-badge">Campground matches</span></div>
+      <div class="notice"><b>Live availability check</b><span>Choose “Check dates” to verify current inventory on ReserveCalifornia. Availability is not claimed until their booking page confirms it.</span></div>
+      <div id="resultsList" class="results-list"></div>
+    </section>
+  </main>
+  <footer>Made for fewer tabs and better weekends. <span>Not affiliated with California State Parks.</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+const campgrounds = [
+  {name:"Henry Cowell Redwoods State Park",place:"Felton · Santa Cruz Mountains",miles:7,regions:["santa cruz","felton","bay area","monterey"],shade:true,setting:"Redwood forest",sites:"Tent sites",score:98,query:"Henry Cowell Redwoods State Park"},
+  {name:"Big Basin Redwoods State Park",place:"Boulder Creek · Santa Cruz Mountains",miles:27,regions:["santa cruz","boulder creek","bay area"],shade:true,setting:"Old-growth redwoods",sites:"Tent sites",score:96,query:"Big Basin Redwoods State Park"},
+  {name:"New Brighton State Beach",place:"Capitola · Monterey Bay",miles:8,regions:["santa cruz","capitola","monterey","bay area"],shade:true,setting:"Coastal bluff",sites:"Tent sites",score:94,query:"New Brighton State Beach"},
+  {name:"Butano State Park",place:"Pescadero · San Mateo Coast",miles:43,regions:["santa cruz","pescadero","bay area","san francisco"],shade:true,setting:"Secluded redwoods",sites:"Tent sites",score:93,query:"Butano State Park"},
+  {name:"Pfeiffer Big Sur State Park",place:"Big Sur · Monterey County",miles:67,regions:["santa cruz","big sur","monterey","central coast"],shade:true,setting:"Redwoods & river",sites:"Tent sites",score:95,query:"Pfeiffer Big Sur State Park"},
+  {name:"Samuel P. Taylor State Park",place:"Lagunitas · Marin County",miles:105,regions:["san francisco","marin","bay area","lagunitas"],shade:true,setting:"Redwood grove",sites:"Tent sites",score:92,query:"Samuel P Taylor State Park"},
+  {name:"Mount Diablo State Park",place:"Clayton · East Bay",miles:82,regions:["san francisco","bay area","oakland","clayton"],shade:false,setting:"Mountain views",sites:"Tent sites",score:86,query:"Mount Diablo State Park"},
+  {name:"Morro Bay State Park",place:"Morro Bay · Central Coast",miles:145,regions:["morro bay","san luis obispo","central coast"],shade:true,setting:"Coastal woodland",sites:"Tent sites",score:91,query:"Morro Bay State Park"},
+  {name:"Calaveras Big Trees State Park",place:"Arnold · Sierra Nevada",miles:170,regions:["arnold","sierra","sacramento","stockton"],shade:true,setting:"Giant sequoias",sites:"Tent sites",score:97,query:"Calaveras Big Trees State Park"},
+  {name:"Doheny State Beach",place:"Dana Point · Orange County",miles:390,regions:["los angeles","orange county","dana point","san diego"],shade:false,setting:"Beachfront",sites:"Tent sites",score:84,query:"Doheny State Beach"}
+];
+
+const $ = id => document.getElementById(id);
+const form = $("searchForm");
+
+function isoDate(date){return date.toISOString().slice(0,10)}
+function setDefaultDates(){
+  const arrive=new Date(); arrive.setDate(arrive.getDate()+60);
+  const depart=new Date(arrive); depart.setDate(depart.getDate()+3);
+  $("arrival").value=isoDate(arrive); $("departure").value=isoDate(depart);
+  $("arrival").min=isoDate(new Date()); $("departure").min=isoDate(arrive);
+}
+function reserveUrl(camp){
+  const query=new URLSearchParams({q:camp.query});
+  return `https://www.reservecalifornia.com/Web/Search/Facilities?${query.toString()}`;
+}
+function card(camp){
+  return `<article class="result-card"><div><h3>${camp.name}</h3><div class="result-meta">${camp.place} · About ${camp.miles} miles</div><div class="tags"><span class="tag">△ ${camp.sites}</span><span class="tag ${camp.shade?'shade':''}">${camp.shade?'♧ Shaded setting':'☀ Limited shade'}</span><span class="tag">${camp.setting}</span></div></div><div class="result-actions"><span class="match-score"><b>${camp.score}% match</b> to your needs</span><a class="reserve-link" href="${reserveUrl(camp)}" target="_blank" rel="noopener">Check dates <span>↗</span></a></div></article>`;
+}
+function search(event){
+  event.preventDefault();
+  const location=$("location").value.trim().toLowerCase();
+  const radius=Number($("radius").value); const shade=$("shade").checked;
+  const arrival=$("arrival").value; const departure=$("departure").value;
+  if(new Date(departure)<=new Date(arrival)){showToast("Departure must be after arrival.");return}
+  let matches=campgrounds.filter(c=>c.miles<=radius && (!shade||c.shade));
+  const local=matches.filter(c=>c.regions.some(r=>r.includes(location)||location.includes(r)));
+  if(local.length) matches=local;
+  matches.sort((a,b)=>b.score-a.score);
+  $("resultCount").textContent=`${matches.length} campground${matches.length===1?'':'s'} worth checking`;
+  $("resultsList").innerHTML=matches.length?matches.map(card).join(""):`<div class="empty"><h3>No close matches yet</h3><p>Try a larger driving distance or turn off the shade requirement.</p></div>`;
+  $("resultsSection").hidden=false;
+  localStorage.setItem("campfinder-search",JSON.stringify({location,radius,shade,arrival,departure}));
+  $("resultsSection").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function showToast(message){const toast=$("toast");toast.textContent=message;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),2600)}
+$("arrival").addEventListener("change",()=>{$("departure").min=$("arrival").value;if($("departure").value<=$("arrival").value){const d=new Date($("arrival").value+"T12:00:00");d.setDate(d.getDate()+2);$("departure").value=isoDate(d)}});
+$("clearBtn").addEventListener("click",()=>{form.reset();$("location").value="santa cruz";setDefaultDates();$("resultsSection").hidden=true;localStorage.removeItem("campfinder-search")});
+form.addEventListener("submit",search);
+setDefaultDates();
+try{const saved=JSON.parse(localStorage.getItem("campfinder-search"));if(saved){$("location").value=saved.location;$("radius").value=saved.radius;$("shade").checked=saved.shade;$("arrival").value=saved.arrival;$("departure").value=saved.departure}}catch{}
+  </script>
+</body>
+</html>
